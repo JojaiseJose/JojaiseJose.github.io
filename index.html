@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="CouponHunter — promo codes from stores people actually shop at. Copy a code, paste it at checkout, pay less." />
+<link rel="icon" href="data:," />
+<title>CouponHunter — Promo Codes &amp; Discounts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<!--
+  Google AdSense: cuando tengas tu código, pega aquí el script de AdSense
+  (https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXX)
+  y reemplaza cada marcador «Espacio AdSense» por tu bloque <ins class="adsbygoogle">.
+-->
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#edf2e9; --surface:#fbfcf8; --text:#16211a; --dim:#5a6a5f;
+  --border:#16211a; --accent:#c8f169; --on-accent:#16211a; --pop:#ff6b35;
+  --ticket:#16211a; --ticket-ink:#f2f7ec; --shadow:6px 6px 0 var(--border);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0d140f; --surface:#16211a; --text:#eef5e9; --dim:#a7b8ab;
+    --border:#eef5e9; --pop:#ff8a5c; --ticket:#c8f169; --ticket-ink:#16211a;
+    --shadow:6px 6px 0 rgba(0,0,0,.55); }
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:radial-gradient(circle at 88% -6%,color-mix(in srgb,var(--accent) 55%,transparent) 0 220px,transparent 221px),var(--bg);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+button,select,input{font:inherit;min-height:44px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.25rem;letter-spacing:-.02em}
+.brand-mark{width:38px;height:38px;flex:none;display:grid;place-items:center;background:var(--accent);color:var(--on-accent);
+  border:2px solid var(--border);border-radius:10px;font-size:1.15rem;font-weight:900;transform:rotate(-6deg)}
+.brand em{font-style:normal;color:var(--pop)}
+.lang{display:flex;align-items:center;gap:8px}
+.lang label{font-size:.85rem;font-weight:700;color:var(--dim)}
+.lang select{appearance:none;-webkit-appearance:none;background:var(--surface);color:var(--text);
+  border:2px solid var(--border);border-radius:999px;padding:8px 36px 8px 16px;font-weight:700;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center}
+[dir="rtl"] .lang select{padding:8px 16px 8px 36px;background-position:left 14px center}
+
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;
+  padding-block:clamp(28px,6vw,72px) clamp(36px,6vw,64px)}
+h1{margin:0;font-size:clamp(2.6rem,7.2vw,5rem);line-height:1.08;letter-spacing:-.03em;font-weight:900;text-wrap:balance}
+h1 .hl{background:var(--accent);color:var(--on-accent);padding:0 .14em;border-radius:.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sub{margin:22px 0 0;font-size:clamp(1.02rem,2vw,1.2rem);line-height:1.55;color:var(--dim);max-width:34rem;font-weight:500}
+.search{margin-top:30px;display:flex;max-width:34rem}
+.search input{flex:1;min-width:0;background:var(--surface);color:var(--text);border:2px solid var(--border);
+  border-radius:14px;padding:12px 16px;font-weight:600;box-shadow:var(--shadow)}
+.search input::placeholder{color:var(--dim);font-weight:500}
+
+.ticket-art{position:relative;justify-self:center;width:min(340px,88vw)}
+.ticket{position:relative;background:var(--ticket);color:var(--ticket-ink);border-radius:20px;
+  padding:30px 28px 26px;transform:rotate(4deg);box-shadow:10px 12px 0 rgba(0,0,0,.18)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:28px;height:28px;border-radius:50%;background:var(--bg);transform:translateY(-50%)}
+.ticket::before{inset-inline-start:-14px}.ticket::after{inset-inline-end:-14px}
+.ticket .pct{font-size:4.6rem;font-weight:900;line-height:1;letter-spacing:-.04em}
+.ticket .pct span{color:var(--pop)}
+.ticket .off{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;opacity:.85;margin-top:6px}
+.ticket .perf{border-top:2px dashed color-mix(in srgb,var(--ticket-ink) 45%,transparent);margin:22px -6px 18px}
+.ticket .code-line{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:1.05rem;font-weight:600;letter-spacing:.18em}
+.stamp{position:absolute;inset-inline-end:-8px;top:-18px;background:var(--pop);color:#fff;font-weight:900;
+  font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:999px;
+  transform:rotate(8deg);border:2px solid var(--border);z-index:1;white-space:nowrap}
+
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+h2{margin:0;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;letter-spacing:-.02em}
+.count{color:var(--dim);font-weight:700;font-size:.95rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{border:2px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;
+  padding:8px 16px;font-weight:700;cursor:pointer;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:18px}
+.card{background:var(--surface);border:2px solid var(--border);border-radius:18px;padding:20px;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.card-top{display:flex;align-items:center;gap:12px}
+.avatar{width:46px;height:46px;flex:none;border-radius:12px;background:var(--accent);color:var(--on-accent);
+  border:2px solid var(--border);display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+.store{font-weight:900;font-size:1.08rem;line-height:1.15}
+.cat{color:var(--dim);font-size:.85rem;font-weight:600}
+.discount{margin-inline-start:auto;flex:none;background:var(--pop);color:#fff;font-weight:900;
+  padding:6px 12px;border-radius:999px;font-size:.92rem;border:2px solid var(--border)}
+.card p{margin:0;color:var(--dim);line-height:1.5;font-weight:500}
+.expires{font-size:.85rem;font-weight:700;color:var(--dim)}
+.card-actions{display:flex;gap:10px;margin-top:auto;padding-top:4px}
+.copy-btn{flex:1;min-width:0;border:2px solid var(--border);border-radius:12px;background:var(--text);color:var(--bg);
+  cursor:pointer;font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;letter-spacing:.06em;
+  padding:11px 14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (prefers-color-scheme:dark){.copy-btn{background:var(--accent);color:var(--on-accent)}}
+.copy-btn.copied{background:var(--pop);color:#fff}
+.shop-btn{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--border);
+  border-radius:12px;padding:11px 16px;background:var(--surface);color:var(--text);font-weight:800;text-decoration:none;min-height:44px}
+
+.empty{border:2px dashed color-mix(in srgb,var(--text) 45%,transparent);border-radius:20px;
+  padding:clamp(30px,6vw,54px) 24px;text-align:center;background:color-mix(in srgb,var(--surface) 55%,transparent)}
+.empty .big{font-size:2.6rem;line-height:1}
+.empty h3{margin:14px 0 8px;font-size:1.45rem;font-weight:900}
+.empty p{margin:0 auto;color:var(--dim);line-height:1.6;max-width:30rem;font-weight:500}
+
+.ad-slot{margin-block:22px}
+.ad-placeholder{border:2px dashed color-mix(in srgb,var(--text) 40%,transparent);border-radius:14px;
+  background:color-mix(in srgb,var(--surface) 55%,transparent);color:var(--dim);font-weight:800;
+  letter-spacing:.08em;text-transform:uppercase;font-size:.82rem;display:grid;place-items:center;
+  text-align:center;padding:18px;min-height:100px}
+.ad-slot.feed{grid-column:1/-1;margin-block:0}
+
+.how{padding-block:clamp(44px,7vw,76px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.step{background:var(--surface);border:2px solid var(--border);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.step .num{width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--on-accent);
+  border:2px solid var(--border);display:grid;place-items:center;font-weight:900;margin-bottom:14px}
+.step h3{margin:0 0 6px;font-size:1.08rem;font-weight:900}
+.step p{margin:0;color:var(--dim);line-height:1.55;font-weight:500}
+
+footer{border-top:2px solid color-mix(in srgb,var(--text) 18%,transparent);padding-block:26px 40px;
+  color:var(--dim);font-size:.92rem;line-height:1.6;font-weight:500;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .fbrand{font-weight:900;color:var(--text)}
+
+@media (max-width:760px){
+  .wrap{width:calc(100% - 32px)}
+  .hero{grid-template-columns:1fr;gap:36px}
+  .ticket-art{order:2}
+  .steps{grid-template-columns:1fr}
+  .lang label{display:none}
+  .search{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){.ticket,.stamp,.brand-mark{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">%</span><span>Coupon<em>Hunter</em></span></div>
+    <div class="lang">
+      <label for="lang-select" id="lang-label">Language</label>
+      <select id="lang-select" aria-label="Language"></select>
+    </div>
+  </header>
+
+  <!-- AdSense: banner superior -->
+  <div class="ad-slot" aria-label="Espacio AdSense"><div class="ad-placeholder">Espacio AdSense</div></div>
+
+  <section class="hero">
+    <div>
+      <h1><span id="hero-a">Hunt the code.</span><br /><span class="hl" id="hero-b">Keep the change.</span></h1>
+      <p class="sub" id="subtitle"></p>
+      <div class="search">
+        <label class="sr-only" for="search-input" id="search-label">Search codes</label>
+        <input id="search-input" type="search" autocomplete="off" />
+      </div>
+    </div>
+    <div class="ticket-art" aria-hidden="true">
+      <div class="stamp" id="stamp"></div>
+      <div class="ticket">
+        <div class="pct">%<span>OFF</span></div>
+        <div class="off" id="ticket-off"></div>
+        <div class="perf"></div>
+        <div class="code-line">COUPON·HUNTER</div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="section-head">
+      <h2 id="codes-title"></h2>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <div class="big" aria-hidden="true">🎯</div>
+      <h3 id="empty-title"></h3>
+      <p id="empty-body"></p>
+    </div>
+
+    <!-- AdSense: entre cupones / bajo la lista -->
+    <div class="ad-slot" aria-label="Espacio AdSense"><div class="ad-placeholder">Espacio AdSense</div></div>
+  </main>
+
+  <section class="how">
+    <h2 id="how-title"></h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3 id="step1t"></h3><p id="step1b"></p></div>
+      <div class="step"><div class="num">2</div><h3 id="step2t"></h3><p id="step2b"></p></div>
+      <div class="step"><div class="num">3</div><h3 id="step3t"></h3><p id="step3b"></p></div>
+    </div>
+  </section>
+
+  <!-- AdSense: pie de página -->
+  <div class="ad-slot" aria-label="Espacio AdSense"><div class="ad-placeholder">Espacio AdSense</div></div>
+
+  <footer>
+    <span class="fbrand">CouponHunter</span>
+    <span id="footer-note"></span>
+  </footer>
+</div>
+
+<script>
+"use strict";
+/* ============================================================
+   LISTA DE CUPONES — agrega aquí los códigos reales.
+   Formato de cada cupón:
+   { store:"Nombre tienda", code:"CODIGO10", discount:"-10%",
+     category:"tech", title:"Descripción corta",
+     url:"https://enlace-de-la-tienda", expires:"2027-01-31" }
+   Categorías válidas: fashion, tech, food, travel, beauty,
+   home, sports, gaming (o cualquier texto: se muestra tal cual).
+   ============================================================ */
+var COUPONS = [];
+
+var LANGS = [
+  {code:"en",name:"English"},{code:"es",name:"Español"},{code:"pt",name:"Português"},
+  {code:"fr",name:"Français"},{code:"de",name:"Deutsch"},{code:"it",name:"Italiano"},
+  {code:"nl",name:"Nederlands"},{code:"pl",name:"Polski"},{code:"ar",name:"العربية"}
+];
+var CATEGORIES = ["fashion","tech","food","travel","beauty","home","sports","gaming"];
+var CAT = {
+  en:{fashion:"Fashion",tech:"Tech",food:"Food & Drink",travel:"Travel",beauty:"Beauty",home:"Home",sports:"Sports",gaming:"Gaming"},
+  es:{fashion:"Moda",tech:"Tecnología",food:"Comida y bebida",travel:"Viajes",beauty:"Belleza",home:"Hogar",sports:"Deporte",gaming:"Videojuegos"},
+  pt:{fashion:"Moda",tech:"Tecnologia",food:"Comida e bebida",travel:"Viagens",beauty:"Beleza",home:"Casa",sports:"Esporte",gaming:"Games"},
+  fr:{fashion:"Mode",tech:"Tech",food:"Restauration",travel:"Voyages",beauty:"Beauté",home:"Maison",sports:"Sport",gaming:"Jeux vidéo"},
+  de:{fashion:"Mode",tech:"Technik",food:"Essen & Trinken",travel:"Reisen",beauty:"Beauty",home:"Zuhause",sports:"Sport",gaming:"Gaming"},
+  it:{fashion:"Moda",tech:"Tecnologia",food:"Cibo e bevande",travel:"Viaggi",beauty:"Bellezza",home:"Casa",sports:"Sport",gaming:"Videogiochi"},
+  nl:{fashion:"Mode",tech:"Tech",food:"Eten & drinken",travel:"Reizen",beauty:"Beauty",home:"Huis",sports:"Sport",gaming:"Gaming"},
+  pl:{fashion:"Moda",tech:"Technologia",food:"Jedzenie i napoje",travel:"Podróże",beauty:"Uroda",home:"Dom",sports:"Sport",gaming:"Gry"},
+  ar:{fashion:"الأزياء",tech:"التقنية",food:"الطعام والشراب",travel:"السفر",beauty:"الجمال",home:"المنزل",sports:"الرياضة",gaming:"الألعاب"}
+};
+var T = {
+  "en": {
+    "language": "Language",
+    "searchLabel": "Search codes",
+    "heroA": "Hunt the code.",
+    "heroB": "Keep the change.",
+    "subtitle": "Promo codes from stores people actually shop at. Copy one, paste it at checkout, pay less — that is the whole trick.",
+    "searchPlaceholder": "Search stores or codes…",
+    "stamp": "New codes soon",
+    "ticketOff": "Off your order",
+    "codesTitle": "Latest codes",
+    "all": "All",
+    "countOne": "1 code",
+    "countMany": "{n} codes",
+    "emptyTitle": "The hunt is on",
+    "emptyBody": "New codes are being tracked down right now and will land here soon. Check back before your next checkout.",
+    "noResultsTitle": "Nothing caught",
+    "noResultsBody": "No codes match that search. Try a different store or clear the search.",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "shop": "Shop",
+    "expires": "Expires {date}",
+    "howTitle": "How it works",
+    "step1t": "Find your store",
+    "step1b": "Search for the shop you are about to buy from and pick the code that fits your order.",
+    "step2t": "Copy the code",
+    "step2b": "One tap copies it. No sign-up, no surveys, no games.",
+    "step3t": "Paste at checkout",
+    "step3b": "Drop it into the promo-code box before you pay and watch the total drop.",
+    "footerNote": "Codes can expire or carry conditions set by each store. Always check the final price at checkout.",
+    "report": "Code didn't work?",
+    "reportTitle": "Report this code",
+    "reasonInvalid": "It didn't work",
+    "reasonExpired": "It expired",
+    "reasonOther": "Something else",
+    "notePlaceholder": "Anything else we should know? (optional)",
+    "sendReport": "Send report",
+    "cancel": "Cancel",
+    "reportSent": "Thanks! We'll check this code.",
+    "reportFailed": "Couldn't send the report. Try again."
+  },
+  "es": {
+    "language": "Idioma",
+    "searchLabel": "Buscar códigos",
+    "heroA": "Caza el código.",
+    "heroB": "Quédate con el cambio.",
+    "subtitle": "Códigos promocionales de tiendas donde la gente compra de verdad. Copia uno, pégalo al pagar y paga menos: ese es todo el truco.",
+    "searchPlaceholder": "Busca tiendas o códigos…",
+    "stamp": "Códigos pronto",
+    "ticketOff": "De descuento",
+    "codesTitle": "Códigos recientes",
+    "all": "Todos",
+    "countOne": "1 código",
+    "countMany": "{n} códigos",
+    "emptyTitle": "La caza está en marcha",
+    "emptyBody": "Estamos rastreando códigos nuevos y llegarán aquí muy pronto. Vuelve antes de tu próxima compra.",
+    "noResultsTitle": "Sin resultados",
+    "noResultsBody": "Ningún código coincide con esa búsqueda. Prueba con otra tienda o borra la búsqueda.",
+    "copy": "Copiar",
+    "copied": "¡Copiado!",
+    "shop": "Comprar",
+    "expires": "Vence el {date}",
+    "howTitle": "Cómo funciona",
+    "step1t": "Encuentra tu tienda",
+    "step1b": "Busca la tienda donde vas a comprar y elige el código que encaje con tu pedido.",
+    "step2t": "Copia el código",
+    "step2b": "Un toque y queda copiado. Sin registros, sin encuestas, sin juegos.",
+    "step3t": "Pégalo al pagar",
+    "step3b": "Ponlo en la casilla de código promocional antes de pagar y mira cómo baja el total.",
+    "footerNote": "Los códigos pueden vencer o tener condiciones de cada tienda. Revisa siempre el precio final al pagar.",
+    "report": "¿El código no funcionó?",
+    "reportTitle": "Reportar este código",
+    "reasonInvalid": "No funcionó",
+    "reasonExpired": "Está vencido",
+    "reasonOther": "Otro problema",
+    "notePlaceholder": "¿Algo más que debamos saber? (opcional)",
+    "sendReport": "Enviar reporte",
+    "cancel": "Cancelar",
+    "reportSent": "¡Gracias! Revisaremos este código.",
+    "reportFailed": "No se pudo enviar el reporte. Inténtalo de nuevo."
+  },
+  "pt": {
+    "language": "Idioma",
+    "searchLabel": "Pesquisar códigos",
+    "heroA": "Cace o código.",
+    "heroB": "Fique com a diferença.",
+    "subtitle": "Códigos promocionais de lojas onde as pessoas realmente compram. Copie um, cole no pagamento e pague menos — é só isso.",
+    "searchPlaceholder": "Pesquise lojas ou códigos…",
+    "stamp": "Códigos em breve",
+    "ticketOff": "De desconto",
+    "codesTitle": "Códigos recentes",
+    "all": "Todos",
+    "countOne": "1 código",
+    "countMany": "{n} códigos",
+    "emptyTitle": "A caça começou",
+    "emptyBody": "Novos códigos estão sendo rastreados agora e chegam aqui em breve. Volte antes da sua próxima compra.",
+    "noResultsTitle": "Nada por aqui",
+    "noResultsBody": "Nenhum código corresponde a essa pesquisa. Tente outra loja ou limpe a pesquisa.",
+    "copy": "Copiar",
+    "copied": "Copiado!",
+    "shop": "Comprar",
+    "expires": "Expira em {date}",
+    "howTitle": "Como funciona",
+    "step1t": "Encontre sua loja",
+    "step1b": "Pesquise a loja onde você vai comprar e escolha o código ideal para o seu pedido.",
+    "step2t": "Copie o código",
+    "step2b": "Um toque e ele está copiado. Sem cadastro, sem pesquisas, sem enrolação.",
+    "step3t": "Cole no pagamento",
+    "step3b": "Coloque no campo de código promocional antes de pagar e veja o total cair.",
+    "footerNote": "Os códigos podem expirar ou ter condições de cada loja. Confira sempre o preço final no pagamento.",
+    "report": "O código não funcionou?",
+    "reportTitle": "Denunciar este código",
+    "reasonInvalid": "Não funcionou",
+    "reasonExpired": "Expirou",
+    "reasonOther": "Outro problema",
+    "notePlaceholder": "Mais alguma coisa? (opcional)",
+    "sendReport": "Enviar denúncia",
+    "cancel": "Cancelar",
+    "reportSent": "Obrigado! Vamos verificar este código.",
+    "reportFailed": "Não foi possível enviar. Tente de novo."
+  },
+  "fr": {
+    "language": "Langue",
+    "searchLabel": "Rechercher des codes",
+    "heroA": "Chassez le code.",
+    "heroB": "Gardez la différence.",
+    "subtitle": "Des codes promo de boutiques où l'on achète vraiment. Copiez-en un, collez-le au paiement, payez moins : c'est tout le truc.",
+    "searchPlaceholder": "Rechercher une boutique ou un code…",
+    "stamp": "Codes bientôt",
+    "ticketOff": "De réduction",
+    "codesTitle": "Codes récents",
+    "all": "Tous",
+    "countOne": "1 code",
+    "countMany": "{n} codes",
+    "emptyTitle": "La chasse est ouverte",
+    "emptyBody": "De nouveaux codes sont en cours de traque et arriveront ici très bientôt. Revenez avant votre prochain achat.",
+    "noResultsTitle": "Rien attrapé",
+    "noResultsBody": "Aucun code ne correspond à cette recherche. Essayez une autre boutique ou effacez la recherche.",
+    "copy": "Copier",
+    "copied": "Copié !",
+    "shop": "Acheter",
+    "expires": "Expire le {date}",
+    "howTitle": "Comment ça marche",
+    "step1t": "Trouvez votre boutique",
+    "step1b": "Cherchez la boutique où vous allez acheter et choisissez le code adapté à votre commande.",
+    "step2t": "Copiez le code",
+    "step2b": "Un toucher suffit pour le copier. Pas d'inscription, pas de sondages, pas de jeux.",
+    "step3t": "Collez au paiement",
+    "step3b": "Mettez-le dans la case code promo avant de payer et regardez le total baisser.",
+    "footerNote": "Les codes peuvent expirer ou avoir des conditions propres à chaque boutique. Vérifiez toujours le prix final au paiement.",
+    "report": "Le code n'a pas marché ?",
+    "reportTitle": "Signaler ce code",
+    "reasonInvalid": "Il n'a pas marché",
+    "reasonExpired": "Il a expiré",
+    "reasonOther": "Autre problème",
+    "notePlaceholder": "Autre chose à signaler ? (optionnel)",
+    "sendReport": "Envoyer le signalement",
+    "cancel": "Annuler",
+    "reportSent": "Merci ! Nous allons vérifier ce code.",
+    "reportFailed": "Envoi impossible. Réessayez."
+  },
+  "de": {
+    "language": "Sprache",
+    "searchLabel": "Codes suchen",
+    "heroA": "Jage den Code.",
+    "heroB": "Behalte das Ersparte.",
+    "subtitle": "Gutscheincodes von Shops, in denen wirklich eingekauft wird. Kopieren, an der Kasse einfügen, weniger zahlen – mehr ist es nicht.",
+    "searchPlaceholder": "Shops oder Codes suchen…",
+    "stamp": "Codes bald da",
+    "ticketOff": "Rabatt auf deine Bestellung",
+    "codesTitle": "Neueste Codes",
+    "all": "Alle",
+    "countOne": "1 Code",
+    "countMany": "{n} Codes",
+    "emptyTitle": "Die Jagd läuft",
+    "emptyBody": "Neue Codes werden gerade aufgespürt und landen bald hier. Schau vor deinem nächsten Kauf wieder vorbei.",
+    "noResultsTitle": "Nichts gefangen",
+    "noResultsBody": "Kein Code passt zu dieser Suche. Versuch einen anderen Shop oder lösche die Suche.",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "shop": "Shoppen",
+    "expires": "Läuft ab am {date}",
+    "howTitle": "So funktioniert es",
+    "step1t": "Finde deinen Shop",
+    "step1b": "Suche den Shop, in dem du kaufen willst, und wähle den Code, der zu deiner Bestellung passt.",
+    "step2t": "Kopiere den Code",
+    "step2b": "Ein Tipp genügt. Keine Anmeldung, keine Umfragen, keine Spielchen.",
+    "step3t": "An der Kasse einfügen",
+    "step3b": "Füge ihn vor dem Bezahlen ins Gutscheinfeld ein und sieh zu, wie der Betrag sinkt.",
+    "footerNote": "Codes können ablaufen oder Bedingungen des jeweiligen Shops haben. Prüfe immer den Endpreis an der Kasse.",
+    "report": "Code hat nicht funktioniert?",
+    "reportTitle": "Diesen Code melden",
+    "reasonInvalid": "Hat nicht funktioniert",
+    "reasonExpired": "Abgelaufen",
+    "reasonOther": "Anderes Problem",
+    "notePlaceholder": "Noch etwas, das wir wissen sollten? (optional)",
+    "sendReport": "Meldung senden",
+    "cancel": "Abbrechen",
+    "reportSent": "Danke! Wir prüfen diesen Code.",
+    "reportFailed": "Meldung konnte nicht gesendet werden. Versuch es erneut."
+  },
+  "it": {
+    "language": "Lingua",
+    "searchLabel": "Cerca codici",
+    "heroA": "Caccia il codice.",
+    "heroB": "Tieni il risparmio.",
+    "subtitle": "Codici sconto di negozi dove la gente compra davvero. Copiane uno, incollalo alla cassa e paga meno: tutto qui.",
+    "searchPlaceholder": "Cerca negozi o codici…",
+    "stamp": "Codici in arrivo",
+    "ticketOff": "Di sconto",
+    "codesTitle": "Codici recenti",
+    "all": "Tutti",
+    "countOne": "1 codice",
+    "countMany": "{n} codici",
+    "emptyTitle": "La caccia è aperta",
+    "emptyBody": "Stiamo rastrellando nuovi codici e arriveranno qui presto. Torna prima del tuo prossimo acquisto.",
+    "noResultsTitle": "Niente da fare",
+    "noResultsBody": "Nessun codice corrisponde alla ricerca. Prova un altro negozio o cancella la ricerca.",
+    "copy": "Copia",
+    "copied": "Copiato!",
+    "shop": "Acquista",
+    "expires": "Scade il {date}",
+    "howTitle": "Come funziona",
+    "step1t": "Trova il tuo negozio",
+    "step1b": "Cerca il negozio dove stai per comprare e scegli il codice adatto al tuo ordine.",
+    "step2t": "Copia il codice",
+    "step2b": "Un tocco e lo hai copiato. Niente registrazioni, sondaggi o giochi.",
+    "step3t": "Incollalo alla cassa",
+    "step3b": "Mettilo nel campo codice sconto prima di pagare e guarda il totale scendere.",
+    "footerNote": "I codici possono scadere o avere condizioni stabilite da ogni negozio. Controlla sempre il prezzo finale alla cassa.",
+    "report": "Il codice non ha funzionato?",
+    "reportTitle": "Segnala questo codice",
+    "reasonInvalid": "Non ha funzionato",
+    "reasonExpired": "È scaduto",
+    "reasonOther": "Altro problema",
+    "notePlaceholder": "Altro da segnalare? (facoltativo)",
+    "sendReport": "Invia segnalazione",
+    "cancel": "Annulla",
+    "reportSent": "Grazie! Controlleremo questo codice.",
+    "reportFailed": "Invio non riuscito. Riprova."
+  },
+  "nl": {
+    "language": "Taal",
+    "searchLabel": "Codes zoeken",
+    "heroA": "Jaag op de code.",
+    "heroB": "Houd het verschil.",
+    "subtitle": "Kortingscodes van winkels waar mensen echt kopen. Kopieer er een, plak hem bij het afrekenen en betaal minder — dat is alles.",
+    "searchPlaceholder": "Zoek winkels of codes…",
+    "stamp": "Codes komen eraan",
+    "ticketOff": "Korting op je bestelling",
+    "codesTitle": "Nieuwste codes",
+    "all": "Alle",
+    "countOne": "1 code",
+    "countMany": "{n} codes",
+    "emptyTitle": "De jacht is geopend",
+    "emptyBody": "Nieuwe codes worden nu opgespoord en landen hier binnenkort. Kom terug voor je volgende aankoop.",
+    "noResultsTitle": "Niets gevangen",
+    "noResultsBody": "Geen code past bij deze zoekopdracht. Probeer een andere winkel of wis de zoekopdracht.",
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd!",
+    "shop": "Winkelen",
+    "expires": "Verloopt op {date}",
+    "howTitle": "Hoe het werkt",
+    "step1t": "Vind je winkel",
+    "step1b": "Zoek de winkel waar je gaat kopen en kies de code die bij je bestelling past.",
+    "step2t": "Kopieer de code",
+    "step2b": "Eén tik en hij is gekopieerd. Geen registratie, geen enquêtes, geen spelletjes.",
+    "step3t": "Plak bij het afrekenen",
+    "step3b": "Zet hem in het kortingscodeveld voordat je betaalt en zie het totaal dalen.",
+    "footerNote": "Codes kunnen verlopen of voorwaarden van de winkel hebben. Controleer altijd de eindprijs bij het afrekenen.",
+    "report": "Werkte de code niet?",
+    "reportTitle": "Deze code melden",
+    "reasonInvalid": "Werkte niet",
+    "reasonExpired": "Verlopen",
+    "reasonOther": "Ander probleem",
+    "notePlaceholder": "Nog iets dat we moeten weten? (optioneel)",
+    "sendReport": "Melding versturen",
+    "cancel": "Annuleren",
+    "reportSent": "Bedankt! We controleren deze code.",
+    "reportFailed": "Versturen mislukt. Probeer het opnieuw."
+  },
+  "pl": {
+    "language": "Język",
+    "searchLabel": "Szukaj kodów",
+    "heroA": "Upoluj kod.",
+    "heroB": "Zatrzymaj oszczędności.",
+    "subtitle": "Kody rabatowe ze sklepów, w których ludzie naprawdę kupują. Skopiuj jeden, wklej przy płatności i zapłać mniej — to cała sztuczka.",
+    "searchPlaceholder": "Szukaj sklepów lub kodów…",
+    "stamp": "Kody już wkrótce",
+    "ticketOff": "Rabatu na zamówienie",
+    "codesTitle": "Najnowsze kody",
+    "all": "Wszystkie",
+    "countOne": "1 kod",
+    "countMany": "{n} kodów",
+    "emptyTitle": "Polowanie trwa",
+    "emptyBody": "Nowe kody są właśnie tropione i wkrótce tu trafią. Wróć przed kolejnymi zakupami.",
+    "noResultsTitle": "Nic nie złapano",
+    "noResultsBody": "Żaden kod nie pasuje do tego wyszukiwania. Spróbuj innego sklepu lub wyczyść wyszukiwanie.",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano!",
+    "shop": "Kupuj",
+    "expires": "Wygasa {date}",
+    "howTitle": "Jak to działa",
+    "step1t": "Znajdź swój sklep",
+    "step1b": "Wyszukaj sklep, w którym zamierzasz kupić, i wybierz kod pasujący do zamówienia.",
+    "step2t": "Skopiuj kod",
+    "step2b": "Jedno dotknięcie i kod jest skopiowany. Bez rejestracji, ankiet i gierek.",
+    "step3t": "Wklej przy płatności",
+    "step3b": "Wpisz go w pole kodu rabatowego przed zapłatą i patrz, jak suma maleje.",
+    "footerNote": "Kody mogą wygasnąć lub mieć warunki ustalone przez sklep. Zawsze sprawdzaj cenę końcową przy płatności.",
+    "report": "Kod nie zadziałał?",
+    "reportTitle": "Zgłoś ten kod",
+    "reasonInvalid": "Nie zadziałał",
+    "reasonExpired": "Wygasł",
+    "reasonOther": "Inny problem",
+    "notePlaceholder": "Coś jeszcze? (opcjonalnie)",
+    "sendReport": "Wyślij zgłoszenie",
+    "cancel": "Anuluj",
+    "reportSent": "Dziękujemy! Sprawdzimy ten kod.",
+    "reportFailed": "Nie udało się wysłać. Spróbuj ponownie."
+  },
+  "ar": {
+    "language": "اللغة",
+    "searchLabel": "ابحث عن الأكواد",
+    "heroA": "اصطد الكود.",
+    "heroB": "واحتفظ بالتوفير.",
+    "subtitle": "أكواد خصم من متاجر يشتري منها الناس فعلًا. انسخ واحدًا والصقه عند الدفع وادفع أقل — هذه هي الحيلة كلها.",
+    "searchPlaceholder": "ابحث عن متجر أو كود…",
+    "stamp": "أكواد قريبًا",
+    "ticketOff": "خصم على طلبك",
+    "codesTitle": "أحدث الأكواد",
+    "all": "الكل",
+    "countOne": "كود واحد",
+    "countMany": "{n} أكواد",
+    "emptyTitle": "الصيد جارٍ",
+    "emptyBody": "يتم الآن تعقّب أكواد جديدة وستصل هنا قريبًا. عُد قبل عملية الشراء التالية.",
+    "noResultsTitle": "لا نتائج",
+    "noResultsBody": "لا يوجد كود يطابق هذا البحث. جرّب متجرًا آخر أو امسح البحث.",
+    "copy": "نسخ",
+    "copied": "تم النسخ!",
+    "shop": "تسوّق",
+    "expires": "ينتهي في {date}",
+    "howTitle": "كيف يعمل",
+    "step1t": "اعثر على متجرك",
+    "step1b": "ابحث عن المتجر الذي ستشتري منه واختر الكود المناسب لطلبك.",
+    "step2t": "انسخ الكود",
+    "step2b": "لمسة واحدة تنسخه. بلا تسجيل، بلا استطلاعات، بلا ألعاب.",
+    "step3t": "الصقه عند الدفع",
+    "step3b": "ضعه في خانة كود الخصم قبل الدفع وشاهد المجموع ينخفض.",
+    "footerNote": "قد تنتهي صلاحية الأكواد أو تكون لها شروط يحددها كل متجر. تحقق دائمًا من السعر النهائي عند الدفع.",
+    "report": "لم يعمل الكود؟",
+    "reportTitle": "الإبلاغ عن هذا الكود",
+    "reasonInvalid": "لم يعمل",
+    "reasonExpired": "انتهت صلاحيته",
+    "reasonOther": "مشكلة أخرى",
+    "notePlaceholder": "أي شيء آخر؟ (اختياري)",
+    "sendReport": "إرسال البلاغ",
+    "cancel": "إلغاء",
+    "reportSent": "شكرًا! سنتحقق من هذا الكود.",
+    "reportFailed": "تعذّر إرسال البلاغ. حاول مرة أخرى."
+  }
+};
+
+function detectLanguage(){
+  var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
+  for (var i=0;i<prefs.length;i++){
+    var base = String(prefs[i]).toLowerCase().split("-")[0];
+    if (T[base]) return base;
+  }
+  return "en";
+}
+
+var lang = detectLanguage();
+var query = "";
+var category = "";
+var $ = function(id){ return document.getElementById(id); };
+
+function catLabel(c){ return (CAT[lang] && CAT[lang][c]) || c; }
+
+function renderChips(){
+  var box = $("chips"); box.innerHTML = "";
+  var all = [{key:"",label:T[lang].all}].concat(CATEGORIES.map(function(c){return {key:c,label:catLabel(c)};}));
+  all.forEach(function(item){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.textContent = item.label;
+    b.setAttribute("aria-pressed", category === item.key ? "true" : "false");
+    b.addEventListener("click", function(){ category = item.key; render(); });
+    box.appendChild(b);
+  });
+}
+
+function filtered(){
+  var q = query.trim().toLowerCase();
+  return COUPONS.filter(function(c){
+    if (category && c.category !== category) return false;
+    if (!q) return true;
+    return [c.store,c.code,c.category,catLabel(c.category),c.title].join(" ").toLowerCase().indexOf(q) !== -1;
+  });
+}
+
+function copyCode(btn, code){
+  function done(){
+    var old = btn.textContent;
+    btn.textContent = T[lang].copied; btn.classList.add("copied");
+    setTimeout(function(){ btn.textContent = old; btn.classList.remove("copied"); }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(code).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = code; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch(e){}
+    document.body.removeChild(ta); done();
+  }
+}
+
+function renderCards(list){
+  var grid = $("grid"); grid.innerHTML = "";
+  list.forEach(function(c, i){
+    var card = document.createElement("article"); card.className = "card";
+    var top = document.createElement("div"); top.className = "card-top";
+    var av = document.createElement("div"); av.className = "avatar"; av.setAttribute("aria-hidden","true");
+    av.textContent = (c.store || "?").trim().charAt(0).toUpperCase();
+    var meta = document.createElement("div");
+    var store = document.createElement("div"); store.className = "store"; store.textContent = c.store;
+    var cat = document.createElement("div"); cat.className = "cat"; cat.textContent = catLabel(c.category);
+    meta.appendChild(store); meta.appendChild(cat);
+    top.appendChild(av); top.appendChild(meta);
+    if (c.discount){
+      var d = document.createElement("span"); d.className = "discount"; d.textContent = c.discount;
+      top.appendChild(d);
+    }
+    card.appendChild(top);
+    if (c.title){ var p = document.createElement("p"); p.textContent = c.title; card.appendChild(p); }
+    if (c.expires){
+      var ex = document.createElement("div"); ex.className = "expires";
+      var dt = new Date(c.expires + "T00:00:00");
+      var ds = isNaN(dt) ? c.expires : dt.toLocaleDateString(lang,{day:"numeric",month:"short",year:"numeric"});
+      ex.textContent = T[lang].expires.replace("{date}", ds);
+      card.appendChild(ex);
+    }
+    var actions = document.createElement("div"); actions.className = "card-actions";
+    var copy = document.createElement("button");
+    copy.type = "button"; copy.className = "copy-btn";
+    copy.textContent = c.code;
+    copy.setAttribute("aria-label", T[lang].copy + ": " + c.code);
+    copy.title = T[lang].copy;
+    copy.addEventListener("click", function(){ copyCode(copy, c.code); });
+    actions.appendChild(copy);
+    if (c.url){
+      var shop = document.createElement("a");
+      shop.className = "shop-btn"; shop.href = c.url; shop.target = "_blank"; shop.rel = "noopener noreferrer";
+      shop.textContent = T[lang].shop;
+      actions.appendChild(shop);
+    }
+    card.appendChild(actions);
+    grid.appendChild(card);
+    if (i === 2 && list.length > 3){
+      var ad = document.createElement("div");
+      ad.className = "ad-slot feed"; ad.setAttribute("aria-label","Espacio AdSense");
+      ad.innerHTML = '<div class="ad-placeholder">Espacio AdSense</div>';
+      grid.appendChild(ad);
+    }
+  });
+}
+
+function render(){
+  var t = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  $("lang-label").textContent = t.language;
+  $("lang-select").setAttribute("aria-label", t.language);
+  $("hero-a").textContent = t.heroA;
+  $("hero-b").textContent = t.heroB;
+  $("subtitle").textContent = t.subtitle;
+  $("search-label").textContent = t.searchLabel;
+  $("search-input").placeholder = t.searchPlaceholder;
+  $("stamp").textContent = t.stamp;
+  $("ticket-off").textContent = t.ticketOff;
+  $("codes-title").textContent = t.codesTitle;
+  $("how-title").textContent = t.howTitle;
+  $("step1t").textContent = t.step1t; $("step1b").textContent = t.step1b;
+  $("step2t").textContent = t.step2t; $("step2b").textContent = t.step2b;
+  $("step3t").textContent = t.step3t; $("step3b").textContent = t.step3b;
+  $("footer-note").textContent = t.footerNote;
+
+  renderChips();
+  var list = filtered();
+  var searching = query.trim() !== "" || category !== "";
+  $("count").textContent = list.length === 1 ? t.countOne : t.countMany.replace("{n}", list.length);
+  renderCards(list);
+  var empty = $("empty");
+  if (list.length === 0){
+    empty.hidden = false;
+    $("empty-title").textContent = searching && COUPONS.length ? t.noResultsTitle : t.emptyTitle;
+    $("empty-body").textContent = searching && COUPONS.length ? t.noResultsBody : t.emptyBody;
+  } else empty.hidden = true;
+}
+
+var select = $("lang-select");
+LANGS.forEach(function(l){
+  var o = document.createElement("option");
+  o.value = l.code; o.textContent = l.name;
+  select.appendChild(o);
+});
+select.value = lang;
+select.addEventListener("change", function(){ lang = select.value; render(); });
+$("search-input").addEventListener("input", function(e){ query = e.target.value; render(); });
+
+render();
+</script>
+</body>
+</html>
