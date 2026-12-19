@@ -13,7 +13,7 @@
 <!--
   Google AdSense: cuando tengas tu código, pega aquí el script de AdSense
   (https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXX)
-  y reemplaza cada marcador «Espacio AdSense» por tu bloque <ins class="adsbygoogle">.
+  y reemplaza cada marcador «» por tu bloque <ins class="adsbygoogle">.
 -->
 <style>
 :root{
@@ -150,7 +150,7 @@ footer .fbrand{font-weight:900;color:var(--text)}
   </header>
 
   <!-- AdSense: banner superior -->
-  <div class="ad-slot" aria-label="Espacio AdSense"><div class="ad-placeholder">Espacio AdSense</div></div>
+  <div class="ad-slot" aria-label=""><div class="ad-placeholder"></div></div>
 
   <section class="hero">
     <div>
@@ -186,7 +186,7 @@ footer .fbrand{font-weight:900;color:var(--text)}
     </div>
 
     <!-- AdSense: entre cupones / bajo la lista -->
-    <div class="ad-slot" aria-label="Espacio AdSense"><div class="ad-placeholder">Espacio AdSense</div></div>
+    <div class="ad-slot" aria-label=""><div class="ad-placeholder"></div></div>
   </main>
 
   <section class="how">
@@ -199,7 +199,7 @@ footer .fbrand{font-weight:900;color:var(--text)}
   </section>
 
   <!-- AdSense: pie de página -->
-  <div class="ad-slot" aria-label="Espacio AdSense"><div class="ad-placeholder">Espacio AdSense</div></div>
+  <div class="ad-slot" aria-label=""><div class="ad-placeholder"></div></div>
 
   <footer>
     <span class="fbrand">CouponHunter</span>
@@ -698,8 +698,8 @@ function renderCards(list){
     grid.appendChild(card);
     if (i === 2 && list.length > 3){
       var ad = document.createElement("div");
-      ad.className = "ad-slot feed"; ad.setAttribute("aria-label","Espacio AdSense");
-      ad.innerHTML = '<div class="ad-placeholder">Espacio AdSense</div>';
+      ad.className = "ad-slot feed"; ad.setAttribute("aria-label","");
+      ad.innerHTML = '<div class="ad-placeholder"></div>';
       grid.appendChild(ad);
     }
   });
