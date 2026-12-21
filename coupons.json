@@ -12,7 +12,14 @@
       "domainSince": 2020,
       "trust": "established",
       "description": "LiFePO4 batteries for RV, marine and solar storage.",
-      "description_es": "Baterías LiFePO4 para RV, marina y solar."
+      "description_es": "Baterías LiFePO4 para RV, marina y solar.",
+      "products": [
+        {
+          "name": "Wattcycle 51.2V 100Ah Golf Cart LiFePO4 Battery",
+          "img": "https://creatives.goaffpro.com/7077125/csbjlmwd-wattcycle-512v-100ah-golf-cart-lifepo4-battery-3200x1200.webp",
+          "url": "https://www.wattcycle.com/?ref=aldqhqou"
+        }
+      ]
     },
     {
       "store": "GenPeptide",
