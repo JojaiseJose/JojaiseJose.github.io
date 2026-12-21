@@ -97,7 +97,7 @@ h2{margin:0;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;letter-spacing:
 .card p{margin:0;color:var(--dim);line-height:1.5;font-weight:500}
 .expires{font-size:.85rem;font-weight:700;color:var(--dim)}
 .card-actions{display:flex;gap:10px;margin-top:auto;padding-top:4px}
-.copy-btn{flex:1;min-width:0;border:2px solid var(--border);border-radius:12px;background:var(--text);color:var(--bg);
+.copy-btn{text-transform:uppercase;flex:1;min-width:0;border:2px solid var(--border);border-radius:12px;background:var(--text);color:var(--bg);
   cursor:pointer;font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;letter-spacing:.06em;
   padding:11px 14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media (prefers-color-scheme:dark){.copy-btn{background:var(--accent);color:var(--on-accent)}}
@@ -255,7 +255,7 @@ var COUPONS = [
   { store:"Wattcycle", code:"BIGSLOT", discount:"-5%",
     category:"tech", title:"5% off your order at Wattcycle",
     url:"https://www.wattcycle.com/?ref=aldqhqou" },
-  { store:"GenPeptide", code:"bigslot", discount:"-10%",
+  { store:"GenPeptide", code:"BIGSLOT", discount:"-10%",
     category:"beauty", title:"10% off your order at GenPeptide",
     url:"https://www.genpeptide.com/?ref=uradvori" },
   { store:"Santa Barbara Chocolate", code:"BESTREWARD", discount:"-10%",
@@ -295,6 +295,9 @@ var COUPONS = [
     category:"beauty", title:"5% off your order at Calf Buster",
     url:"https://thecalfbuster.com/?ref=yceozpak" }
 ];
+
+/* Regla: los códigos siempre en MAYÚSCULA, visual y al copiar. */
+COUPONS.forEach(function(c){ c.code = String(c.code || "").toUpperCase(); });
 
 var LANGS = [
   {code:"en",name:"English"},{code:"es",name:"Español"},{code:"pt",name:"Português"},
@@ -714,6 +717,7 @@ function filtered(){
 }
 
 function copyCode(btn, code){
+  code = String(code || "").toUpperCase();
   function done(){
     var old = btn.textContent;
     btn.textContent = T[lang].copied; btn.classList.add("copied");
