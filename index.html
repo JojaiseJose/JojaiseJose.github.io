@@ -88,7 +88,7 @@ h2{margin:0;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;letter-spacing:
 .card{background:var(--surface);border:2px solid var(--border);border-radius:18px;padding:20px;
   box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
 .card-top{display:flex;align-items:center;gap:12px}
-.avatar{overflow:hidden;width:46px;height:46px;flex:none;border-radius:12px;background:var(--accent);color:var(--on-accent);
+.avatar{position:relative;overflow:hidden;width:46px;height:46px;flex:none;border-radius:12px;background:var(--accent);color:var(--on-accent);
   border:2px solid var(--border);display:grid;place-items:center;font-weight:900;font-size:1.2rem}
 .store{font-weight:900;font-size:1.08rem;line-height:1.15}
 .cat{color:var(--dim);font-size:.85rem;font-weight:600}
@@ -170,7 +170,7 @@ footer .fbrand{font-weight:900;color:var(--text)}
 .empty,.ad-placeholder{border-color:#8FA6CA;background:var(--surface)}
 footer a{color:var(--cobalt);font-weight:700}
 
-.avatar{padding:0}.avatar img{width:100%;height:100%;object-fit:cover;display:block;background:#fff;image-rendering:auto}
+.avatar{padding:0}.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#fff;image-rendering:auto}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0428845346924158" crossorigin="anonymous"></script></head>
 <body>
