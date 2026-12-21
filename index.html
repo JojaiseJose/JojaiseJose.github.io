@@ -174,6 +174,7 @@ footer .fbrand{font-weight:900;color:var(--text)}
 footer a{color:var(--cobalt);font-weight:700}
 
 .avatar{padding:0}.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#fff;image-rendering:auto}
+.store-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;z-index:99}.store-modal.open{display:block}.store-box{background:#fff;max-width:900px;margin:5vh auto;padding:20px;border:2px solid #0B1221;box-shadow:6px 6px 0 #1D4ED8;max-height:90vh;overflow:auto}.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}.prod{border:1.5px solid #0B1221;padding:12px}.prod img{width:100%;height:160px;object-fit:cover;background:#F3F6FB}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0428845346924158" crossorigin="anonymous"></script></head>
 <body>
@@ -743,6 +744,8 @@ var POP={en:["Popularity","High","Medium"],es:["Popularidad","Alta","Media"],pt:
 function popularity(c){var d=String(c.discount||"");var m=d.match(/(\d+(?:\.\d+)?)/);var n=m?parseFloat(m[1]):0;return c.popularity||(((d.indexOf("$")!==-1&&n>=50)||(d.indexOf("%")!==-1&&n>=10))?"high":"medium");}
 var DOMAIN_SINCE={"wattcycle.com": 2020, "genpeptide.com": 2025, "santabarbarachocolate.com": 1999, "engwe.com": 2007, "procolored.eu": null, "procolored.com": 2019, "engwe-bikes-eu.com": 2021, "giantvapes.com": 2013, "apebornfitness.com": 2020, "uk.engwe.com": 2007, "ausomstore.com": 2023, "ipowerqueen.com": 2021, "venalisa.com": 2016, "thecalfbuster.com": 2022};
 var TRUST={en:["HTTPS · domain since {y}","HTTPS · recent domain ({y}), check before paying","HTTPS · domain age not verified"],es:["HTTPS · dominio desde {y}","HTTPS · dominio reciente ({y}), revisa antes de pagar","HTTPS · antigüedad no verificada"],pt:["HTTPS · domínio desde {y}","HTTPS · domínio recente ({y}), confira antes de pagar","HTTPS · idade não verificada"],fr:["HTTPS · domaine depuis {y}","HTTPS · domaine récent ({y}), vérifiez avant de payer","HTTPS · âge non vérifié"],de:["HTTPS · Domain seit {y}","HTTPS · neue Domain ({y}), vor Zahlung prüfen","HTTPS · Alter nicht verifiziert"],it:["HTTPS · dominio dal {y}","HTTPS · dominio recente ({y}), controlla prima di pagare","HTTPS · età non verificata"],nl:["HTTPS · domein sinds {y}","HTTPS · recent domein ({y}), controleer voor betaling","HTTPS · leeftijd niet geverifieerd"],pl:["HTTPS · domena od {y}","HTTPS · nowa domena ({y}), sprawdź przed płatnością","HTTPS · wiek niezweryfikowany"],ar:["HTTPS · النطاق منذ {y}","HTTPS · نطاق حديث ({y})، تحقق قبل الدفع","HTTPS · لم يتم التحقق من العمر"]};
+function openStore(c){document.getElementById('modalStore').textContent=c.store;document.getElementById('modalDesc').textContent=(lang==='es'&&c.description_es)?c.description_es:(c.description||'');var g=document.getElementById('prodGrid');g.innerHTML='';var items=c.products&&c.products.length?c.products:[{name:c.store,img:'https://www.google.com/s2/favicons?domain='+(c.domain||'')+'&sz=256',url:c.url}];items.forEach(function(p){var d=document.createElement('div');d.className='prod';var im=document.createElement('img');im.src=p.img;d.appendChild(im);var h=document.createElement('h3');h.textContent=p.name;d.appendChild(h);var a=document.createElement('a');a.href=p.url||c.url;a.target='_blank';a.rel='nofollow sponsored noopener';a.textContent='Ver producto';d.appendChild(a);g.appendChild(d)});document.getElementById('storeModal').className='store-modal open'}
+document.addEventListener('DOMContentLoaded',function(){document.getElementById('closeModal').onclick=function(){document.getElementById('storeModal').className='store-modal'}});
 function renderCards(list){
   var grid = $("grid"); grid.innerHTML = "";
   list.forEach(function(c, i){
@@ -765,7 +768,7 @@ function renderCards(list){
       var d = document.createElement("span"); d.className = "discount"; d.textContent = c.discount;
       top.appendChild(d);
     }
-    card.appendChild(top);
+    card.appendChild(top); card.style.cursor='pointer'; card.onclick=function(e){if(e.target.tagName==='BUTTON'||e.target.tagName==='A')return; openStore(c)};
     var desc=(lang==='es'&&c.description_es)?c.description_es:c.description; if(desc){var p=document.createElement('p');p.textContent=desc;card.appendChild(p);} if (c.title){ var p2 = document.createElement("p"); p2.textContent = c.title; card.appendChild(p2); }
     if (c.expires){
       var ex = document.createElement("div"); ex.className = "expires";
@@ -844,5 +847,5 @@ $("search-input").addEventListener("input", function(e){ query = e.target.value;
 
 render();
 </script>
-<nav><a href="privacy.html">Privacy</a> · <a href="about.html">About</a> · <a href="terms.html">Terms</a></nav></body>
+<nav><a href="privacy.html">Privacy</a> · <a href="about.html">About</a> · <a href="terms.html">Terms</a></nav><div class="store-modal" id="storeModal"><div class="store-box"><button id="closeModal">×</button><h2 id="modalStore"></h2><p id="modalDesc"></p><div class="prod-grid" id="prodGrid"></div></div></div></body>
 </html>
