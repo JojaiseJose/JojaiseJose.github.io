@@ -6,98 +6,112 @@
       "domain": "wattcycle.com",
       "code": "BIGSLOT",
       "discount": "-5%",
-      "url": "https://www.wattcycle.com/?ref=aldqhqou"
+      "url": "https://www.wattcycle.com/?ref=aldqhqou",
+      "popularity": "medium"
     },
     {
       "store": "GenPeptide",
       "domain": "genpeptide.com",
       "code": "BIGSLOT",
       "discount": "-10%",
-      "url": "https://www.genpeptide.com/?ref=uradvori"
+      "url": "https://www.genpeptide.com/?ref=uradvori",
+      "popularity": "high"
     },
     {
       "store": "Santa Barbara Chocolate",
       "domain": "santabarbarachocolate.com",
       "code": "BESTREWARD",
       "discount": "-10%",
-      "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl"
+      "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl",
+      "popularity": "high"
     },
     {
       "store": "ENGWE",
       "domain": "engwe.com",
       "code": "BIGSLOT",
       "discount": "-10%",
-      "url": "https://us.engwe.com/?ref=wkdvuvha"
+      "url": "https://us.engwe.com/?ref=wkdvuvha",
+      "popularity": "high"
     },
     {
       "store": "Procolored EU",
       "domain": "procolored.eu",
       "code": "BIGSLOT",
       "discount": "-$80",
-      "url": "https://www.procolored.eu/?ref=lywattlt&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+      "url": "https://www.procolored.eu/?ref=lywattlt&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro",
+      "popularity": "high"
     },
     {
       "store": "Procolored",
       "domain": "procolored.com",
       "code": "BIGSLOT",
       "discount": "-$100",
-      "url": "https://www.procolored.com/?ref=oanjiqev&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+      "url": "https://www.procolored.com/?ref=oanjiqev&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro",
+      "popularity": "high"
     },
     {
       "store": "ENGWE EU",
       "domain": "engwe-bikes-eu.com",
       "code": "BIGSLOT",
       "discount": "-10%",
-      "url": "https://engwe-bikes-eu.com/?ref=vvrcquig"
+      "url": "https://engwe-bikes-eu.com/?ref=vvrcquig",
+      "popularity": "high"
     },
     {
       "store": "Giant Vapes",
       "domain": "giantvapes.com",
       "code": "BIGSLOT",
       "discount": "-10%",
-      "url": "https://giantvapes.com/?ref=qbckxrvl"
+      "url": "https://giantvapes.com/?ref=qbckxrvl",
+      "popularity": "high"
     },
     {
       "store": "Apeborn Fitness",
       "domain": "apebornfitness.com",
       "code": "BIGSLOT",
       "discount": "-10%",
-      "url": "https://apebornfitness.com/?ref=zrmcsedl"
+      "url": "https://apebornfitness.com/?ref=zrmcsedl",
+      "popularity": "high"
     },
     {
       "store": "ENGWE UK",
       "domain": "uk.engwe.com",
       "code": "BIGSLOT",
       "discount": "-10%",
-      "url": "https://uk.engwe.com/?ref=thtmcyti"
+      "url": "https://uk.engwe.com/?ref=thtmcyti",
+      "popularity": "high"
     },
     {
       "store": "Ausom",
       "domain": "ausomstore.com",
       "code": "BIGSLOT",
       "discount": "-$50",
-      "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro"
+      "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro",
+      "popularity": "high"
     },
     {
       "store": "Power Queen",
       "domain": "ipowerqueen.com",
       "code": "BIGSLOT",
       "discount": "-6%",
-      "url": "https://ipowerqueen.com/?ref=bunbcfwa"
+      "url": "https://ipowerqueen.com/?ref=bunbcfwa",
+      "popularity": "medium"
     },
     {
       "store": "Venalisa",
       "domain": "venalisa.com",
       "code": "BIGSLOTI",
       "discount": "-10%",
-      "url": "https://venalisa.com/?ref=ejrdnjfb"
+      "url": "https://venalisa.com/?ref=ejrdnjfb",
+      "popularity": "high"
     },
     {
       "store": "Calf Buster",
       "domain": "thecalfbuster.com",
       "code": "ANYCURLEW",
       "discount": "-5%",
-      "url": "https://thecalfbuster.com/?ref=yceozpak"
+      "url": "https://thecalfbuster.com/?ref=yceozpak",
+      "popularity": "medium"
     }
   ]
 }
