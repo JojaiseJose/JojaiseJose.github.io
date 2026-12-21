@@ -766,7 +766,7 @@ function renderCards(list){
       top.appendChild(d);
     }
     card.appendChild(top);
-    if (c.title){ var p = document.createElement("p"); p.textContent = c.title; card.appendChild(p); }
+    var desc=(lang==='es'&&c.description_es)?c.description_es:c.description; if(desc){var p=document.createElement('p');p.textContent=desc;card.appendChild(p);} if (c.title){ var p2 = document.createElement("p"); p2.textContent = c.title; card.appendChild(p2); }
     if (c.expires){
       var ex = document.createElement("div"); ex.className = "expires";
       var dt = new Date(c.expires + "T00:00:00");

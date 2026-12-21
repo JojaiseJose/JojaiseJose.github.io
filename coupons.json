@@ -10,7 +10,9 @@
       "popularity": "medium",
       "https": true,
       "domainSince": 2020,
-      "trust": "established"
+      "trust": "established",
+      "description": "LiFePO4 batteries for RV, marine and solar storage.",
+      "description_es": "Baterías LiFePO4 para RV, marina y solar."
     },
     {
       "store": "GenPeptide",
@@ -21,7 +23,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2025,
-      "trust": "recent"
+      "trust": "recent",
+      "description": "Peptide and research products store.",
+      "description_es": "Tienda de péptidos e investigación."
     },
     {
       "store": "Santa Barbara Chocolate",
@@ -32,7 +36,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 1999,
-      "trust": "established"
+      "trust": "established",
+      "description": "Organic chocolate and cacao products.",
+      "description_es": "Chocolate orgánico y cacao."
     },
     {
       "store": "ENGWE",
@@ -43,7 +49,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2007,
-      "trust": "established"
+      "trust": "established",
+      "description": "Electric bikes for city and off-road riding.",
+      "description_es": "Bicicletas eléctricas urbanas y todoterreno."
     },
     {
       "store": "Procolored EU",
@@ -54,7 +62,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": null,
-      "trust": "unknown"
+      "trust": "unknown",
+      "description": "UV and DTF printers for custom printing.",
+      "description_es": "Impresoras UV y DTF personalizadas."
     },
     {
       "store": "Procolored",
@@ -65,7 +75,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2019,
-      "trust": "established"
+      "trust": "established",
+      "description": "UV and DTF printers for custom printing.",
+      "description_es": "Impresoras UV y DTF personalizadas."
     },
     {
       "store": "ENGWE EU",
@@ -76,7 +88,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2021,
-      "trust": "established"
+      "trust": "established",
+      "description": "Electric bikes, EU store.",
+      "description_es": "Bicicletas eléctricas, tienda EU."
     },
     {
       "store": "Giant Vapes",
@@ -87,7 +101,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2013,
-      "trust": "established"
+      "trust": "established",
+      "description": "Vaping devices and e-liquids.",
+      "description_es": "Dispositivos de vapeo y líquidos."
     },
     {
       "store": "Apeborn Fitness",
@@ -98,7 +114,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2020,
-      "trust": "established"
+      "trust": "established",
+      "description": "Fitness and strength training gear.",
+      "description_es": "Equipo de fitness y fuerza."
     },
     {
       "store": "ENGWE UK",
@@ -109,7 +127,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2007,
-      "trust": "established"
+      "trust": "established",
+      "description": "Electric bikes, UK store.",
+      "description_es": "Bicicletas eléctricas, tienda UK."
     },
     {
       "store": "Ausom",
@@ -120,7 +140,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2023,
-      "trust": "established"
+      "trust": "established",
+      "description": "Electric scooters and e-bikes.",
+      "description_es": "Patinetes y bicicletas eléctricas."
     },
     {
       "store": "Power Queen",
@@ -131,7 +153,9 @@
       "popularity": "medium",
       "https": true,
       "domainSince": 2021,
-      "trust": "established"
+      "trust": "established",
+      "description": "LiFePO4 batteries for solar and RV.",
+      "description_es": "Baterías LiFePO4 para solar y RV."
     },
     {
       "store": "Venalisa",
@@ -142,7 +166,9 @@
       "popularity": "high",
       "https": true,
       "domainSince": 2016,
-      "trust": "established"
+      "trust": "established",
+      "description": "Gel nail polish and manicure products.",
+      "description_es": "Esmaltes en gel y manicura."
     },
     {
       "store": "Calf Buster",
@@ -153,7 +179,9 @@
       "popularity": "medium",
       "https": true,
       "domainSince": 2022,
-      "trust": "established"
+      "trust": "established",
+      "description": "Calf training and fitness equipment.",
+      "description_es": "Equipo para pantorrillas y fitness."
     }
   ]
 }
