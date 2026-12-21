@@ -92,6 +92,7 @@ h2{margin:0;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;letter-spacing:
   border:2px solid var(--border);display:grid;place-items:center;font-weight:900;font-size:1.2rem}
 .store{font-weight:900;font-size:1.08rem;line-height:1.15}
 .cat{color:var(--dim);font-size:.85rem;font-weight:600}
+.trust{font-size:.78rem;font-weight:700;color:var(--dim);margin-top:1px}
 .popularity{font-size:.8rem;font-weight:900;color:var(--cobalt,#1D4ED8);margin-top:2px}
 .popularity .bars{letter-spacing:2px}
 .discount{margin-inline-start:auto;flex:none;background:var(--pop);color:#fff;font-weight:900;
@@ -740,6 +741,8 @@ function copyCode(btn, code){
 
 var POP={en:["Popularity","High","Medium"],es:["Popularidad","Alta","Media"],pt:["Popularidade","Alta","Média"],fr:["Popularité","Élevée","Moyenne"],de:["Beliebtheit","Hoch","Mittel"],it:["Popolarità","Alta","Media"],nl:["Populariteit","Hoog","Gemiddeld"],pl:["Popularność","Wysoka","Średnia"],ar:["الشعبية","عالية","متوسطة"]};
 function popularity(c){var d=String(c.discount||"");var m=d.match(/(\d+(?:\.\d+)?)/);var n=m?parseFloat(m[1]):0;return c.popularity||(((d.indexOf("$")!==-1&&n>=50)||(d.indexOf("%")!==-1&&n>=10))?"high":"medium");}
+var DOMAIN_SINCE={"wattcycle.com": 2020, "genpeptide.com": 2025, "santabarbarachocolate.com": 1999, "engwe.com": 2007, "procolored.eu": null, "procolored.com": 2019, "engwe-bikes-eu.com": 2021, "giantvapes.com": 2013, "apebornfitness.com": 2020, "uk.engwe.com": 2007, "ausomstore.com": 2023, "ipowerqueen.com": 2021, "venalisa.com": 2016, "thecalfbuster.com": 2022};
+var TRUST={en:["HTTPS · domain since {y}","HTTPS · recent domain ({y}), check before paying","HTTPS · domain age not verified"],es:["HTTPS · dominio desde {y}","HTTPS · dominio reciente ({y}), revisa antes de pagar","HTTPS · antigüedad no verificada"],pt:["HTTPS · domínio desde {y}","HTTPS · domínio recente ({y}), confira antes de pagar","HTTPS · idade não verificada"],fr:["HTTPS · domaine depuis {y}","HTTPS · domaine récent ({y}), vérifiez avant de payer","HTTPS · âge non vérifié"],de:["HTTPS · Domain seit {y}","HTTPS · neue Domain ({y}), vor Zahlung prüfen","HTTPS · Alter nicht verifiziert"],it:["HTTPS · dominio dal {y}","HTTPS · dominio recente ({y}), controlla prima di pagare","HTTPS · età non verificata"],nl:["HTTPS · domein sinds {y}","HTTPS · recent domein ({y}), controleer voor betaling","HTTPS · leeftijd niet geverifieerd"],pl:["HTTPS · domena od {y}","HTTPS · nowa domena ({y}), sprawdź przed płatnością","HTTPS · wiek niezweryfikowany"],ar:["HTTPS · النطاق منذ {y}","HTTPS · نطاق حديث ({y})، تحقق قبل الدفع","HTTPS · لم يتم التحقق من العمر"]};
 function renderCards(list){
   var grid = $("grid"); grid.innerHTML = "";
   list.forEach(function(c, i){
@@ -754,6 +757,9 @@ function renderCards(list){
     meta.appendChild(store); meta.appendChild(cat);
     var popEl=document.createElement("div"); popEl.className="popularity"; var isHigh=popularity(c)==="high"; var pl=POP[lang]||POP.en;
     popEl.textContent=(isHigh?"●●● ":"●●○ ")+pl[0]+": "+(isHigh?pl[1]:pl[2]); meta.appendChild(popEl);
+    var tr=document.createElement("div"); tr.className="trust"; var dom2=c.domain||""; try{dom2=dom2||new URL(c.url).hostname.replace(/^www\./,"");}catch(e){}
+    var yr=c.domainSince||DOMAIN_SINCE[dom2]; var tl=TRUST[lang]||TRUST.en;
+    tr.textContent=(yr?(yr>=2025?"⚠ ":"🛡 ")+ (yr>=2025?tl[1]:tl[0]).replace("{y}",yr) : "🛡 "+tl[2]); meta.appendChild(tr);
     top.appendChild(av); top.appendChild(meta);
     if (c.discount){
       var d = document.createElement("span"); d.className = "discount"; d.textContent = c.discount;

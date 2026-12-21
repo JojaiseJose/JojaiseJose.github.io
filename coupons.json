@@ -7,7 +7,10 @@
       "code": "BIGSLOT",
       "discount": "-5%",
       "url": "https://www.wattcycle.com/?ref=aldqhqou",
-      "popularity": "medium"
+      "popularity": "medium",
+      "https": true,
+      "domainSince": 2020,
+      "trust": "established"
     },
     {
       "store": "GenPeptide",
@@ -15,7 +18,10 @@
       "code": "BIGSLOT",
       "discount": "-10%",
       "url": "https://www.genpeptide.com/?ref=uradvori",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2025,
+      "trust": "recent"
     },
     {
       "store": "Santa Barbara Chocolate",
@@ -23,7 +29,10 @@
       "code": "BESTREWARD",
       "discount": "-10%",
       "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 1999,
+      "trust": "established"
     },
     {
       "store": "ENGWE",
@@ -31,7 +40,10 @@
       "code": "BIGSLOT",
       "discount": "-10%",
       "url": "https://us.engwe.com/?ref=wkdvuvha",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2007,
+      "trust": "established"
     },
     {
       "store": "Procolored EU",
@@ -39,7 +51,10 @@
       "code": "BIGSLOT",
       "discount": "-$80",
       "url": "https://www.procolored.eu/?ref=lywattlt&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": null,
+      "trust": "unknown"
     },
     {
       "store": "Procolored",
@@ -47,7 +62,10 @@
       "code": "BIGSLOT",
       "discount": "-$100",
       "url": "https://www.procolored.com/?ref=oanjiqev&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2019,
+      "trust": "established"
     },
     {
       "store": "ENGWE EU",
@@ -55,7 +73,10 @@
       "code": "BIGSLOT",
       "discount": "-10%",
       "url": "https://engwe-bikes-eu.com/?ref=vvrcquig",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2021,
+      "trust": "established"
     },
     {
       "store": "Giant Vapes",
@@ -63,7 +84,10 @@
       "code": "BIGSLOT",
       "discount": "-10%",
       "url": "https://giantvapes.com/?ref=qbckxrvl",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2013,
+      "trust": "established"
     },
     {
       "store": "Apeborn Fitness",
@@ -71,7 +95,10 @@
       "code": "BIGSLOT",
       "discount": "-10%",
       "url": "https://apebornfitness.com/?ref=zrmcsedl",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2020,
+      "trust": "established"
     },
     {
       "store": "ENGWE UK",
@@ -79,7 +106,10 @@
       "code": "BIGSLOT",
       "discount": "-10%",
       "url": "https://uk.engwe.com/?ref=thtmcyti",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2007,
+      "trust": "established"
     },
     {
       "store": "Ausom",
@@ -87,7 +117,10 @@
       "code": "BIGSLOT",
       "discount": "-$50",
       "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2023,
+      "trust": "established"
     },
     {
       "store": "Power Queen",
@@ -95,7 +128,10 @@
       "code": "BIGSLOT",
       "discount": "-6%",
       "url": "https://ipowerqueen.com/?ref=bunbcfwa",
-      "popularity": "medium"
+      "popularity": "medium",
+      "https": true,
+      "domainSince": 2021,
+      "trust": "established"
     },
     {
       "store": "Venalisa",
@@ -103,7 +139,10 @@
       "code": "BIGSLOTI",
       "discount": "-10%",
       "url": "https://venalisa.com/?ref=ejrdnjfb",
-      "popularity": "high"
+      "popularity": "high",
+      "https": true,
+      "domainSince": 2016,
+      "trust": "established"
     },
     {
       "store": "Calf Buster",
@@ -111,7 +150,10 @@
       "code": "ANYCURLEW",
       "discount": "-5%",
       "url": "https://thecalfbuster.com/?ref=yceozpak",
-      "popularity": "medium"
+      "popularity": "medium",
+      "https": true,
+      "domainSince": 2022,
+      "trust": "established"
     }
   ]
 }
