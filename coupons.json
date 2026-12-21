@@ -1,0 +1,103 @@
+{
+  "site": "https://jojaisejose.github.io/",
+  "coupons": [
+    {
+      "store": "Wattcycle",
+      "domain": "wattcycle.com",
+      "code": "BIGSLOT",
+      "discount": "-5%",
+      "url": "https://www.wattcycle.com/?ref=aldqhqou"
+    },
+    {
+      "store": "GenPeptide",
+      "domain": "genpeptide.com",
+      "code": "bigslot",
+      "discount": "-10%",
+      "url": "https://www.genpeptide.com/?ref=uradvori"
+    },
+    {
+      "store": "Santa Barbara Chocolate",
+      "domain": "santabarbarachocolate.com",
+      "code": "BESTREWARD",
+      "discount": "-10%",
+      "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl"
+    },
+    {
+      "store": "ENGWE",
+      "domain": "engwe.com",
+      "code": "BIGSLOT",
+      "discount": "-10%",
+      "url": "https://us.engwe.com/?ref=wkdvuvha"
+    },
+    {
+      "store": "Procolored EU",
+      "domain": "procolored.eu",
+      "code": "BIGSLOT",
+      "discount": "-$80",
+      "url": "https://www.procolored.eu/?ref=lywattlt&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+    },
+    {
+      "store": "Procolored",
+      "domain": "procolored.com",
+      "code": "BIGSLOT",
+      "discount": "-$100",
+      "url": "https://www.procolored.com/?ref=oanjiqev&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+    },
+    {
+      "store": "ENGWE EU",
+      "domain": "engwe-bikes-eu.com",
+      "code": "BIGSLOT",
+      "discount": "-10%",
+      "url": "https://engwe-bikes-eu.com/?ref=vvrcquig"
+    },
+    {
+      "store": "Giant Vapes",
+      "domain": "giantvapes.com",
+      "code": "BIGSLOT",
+      "discount": "-10%",
+      "url": "https://giantvapes.com/?ref=qbckxrvl"
+    },
+    {
+      "store": "Apeborn Fitness",
+      "domain": "apebornfitness.com",
+      "code": "BIGSLOT",
+      "discount": "-10%",
+      "url": "https://apebornfitness.com/?ref=zrmcsedl"
+    },
+    {
+      "store": "ENGWE UK",
+      "domain": "uk.engwe.com",
+      "code": "BIGSLOT",
+      "discount": "-10%",
+      "url": "https://uk.engwe.com/?ref=thtmcyti"
+    },
+    {
+      "store": "Ausom",
+      "domain": "ausomstore.com",
+      "code": "BIGSLOT",
+      "discount": "-$50",
+      "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro"
+    },
+    {
+      "store": "Power Queen",
+      "domain": "ipowerqueen.com",
+      "code": "BIGSLOT",
+      "discount": "-6%",
+      "url": "https://ipowerqueen.com/?ref=bunbcfwa"
+    },
+    {
+      "store": "Venalisa",
+      "domain": "venalisa.com",
+      "code": "BIGSLOTI",
+      "discount": "-10%",
+      "url": "https://venalisa.com/?ref=ejrdnjfb"
+    },
+    {
+      "store": "Calf Buster",
+      "domain": "thecalfbuster.com",
+      "code": "ANYCURLEW",
+      "discount": "-5%",
+      "url": "https://thecalfbuster.com/?ref=yceozpak"
+    }
+  ]
+}
