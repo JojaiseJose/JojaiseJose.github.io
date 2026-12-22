@@ -18,6 +18,11 @@
           "name": "Wattcycle 51.2V 100Ah Golf Cart LiFePO4 Battery",
           "img": "https://creatives.goaffpro.com/7077125/csbjlmwd-wattcycle-512v-100ah-golf-cart-lifepo4-battery-3200x1200.webp",
           "url": "https://www.wattcycle.com/?ref=aldqhqou"
+        },
+        {
+          "name": "WattCycle 12V 100Ah Group 24 LiFePO4 Battery for RV Solar, Trolling Motor & Off Grid",
+          "img": "https://www.wattcycle.com/cdn/shop/files/1000_1000.webp?v=1764766395&width=800",
+          "url": "https://www.wattcycle.com/?ref=aldqhqou"
         }
       ]
     },
@@ -32,7 +37,24 @@
       "domainSince": 2025,
       "trust": "recent",
       "description": "Peptide and research products store.",
-      "description_es": "Tienda de péptidos e investigación."
+      "description_es": "Tienda de péptidos e investigación.",
+      "products": [
+        {
+          "name": "BPC-157 10mg",
+          "img": "https://genpeptide.com/wp-content/uploads/2026/03/BPC-157.webp",
+          "url": "https://www.genpeptide.com/?ref=uradvori"
+        },
+        {
+          "name": "GHK-CU",
+          "img": "https://genpeptide.com/wp-content/uploads/2026/03/ghk50.webp",
+          "url": "https://www.genpeptide.com/?ref=uradvori"
+        },
+        {
+          "name": "GLOW (GHK-CU/BPC-157/TB4) 70mg",
+          "img": "https://genpeptide.com/wp-content/uploads/2026/03/glow-1-2.webp",
+          "url": "https://www.genpeptide.com/?ref=uradvori"
+        }
+      ]
     },
     {
       "store": "Santa Barbara Chocolate",
@@ -45,7 +67,29 @@
       "domainSince": 1999,
       "trust": "established",
       "description": "Organic chocolate and cacao products.",
-      "description_es": "Chocolate orgánico y cacao."
+      "description_es": "Chocolate orgánico y cacao.",
+      "products": [
+        {
+          "name": "CocoaDynamics™ – High Flavanol Cocoa Powder | Unsweetened & Non-Alkalized",
+          "img": "https://cdn11.bigcommerce.com/s-ham8sjk/images/stencil/500x500/products/338/1229/Cocoa_Dynamics_High_Flavanol_Cocoa_Powder_Nutritional_Information_on_Bag__45258.1736144562.jpg?c=2",
+          "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl"
+        },
+        {
+          "name": "Polyphenol Rich Cocoa Powder",
+          "img": "https://cdn11.bigcommerce.com/s-ham8sjk/images/stencil/500x500/products/305/1227/Polyphenol_rich_cocoa_powder_nutritional_information_on_bag__48919.1736144351.jpg?c=2",
+          "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl"
+        },
+        {
+          "name": "Ultra Premium Rainforest 72% Dark Chocolate with Cacao",
+          "img": "https://cdn11.bigcommerce.com/s-ham8sjk/images/stencil/500x500/products/350/1250/Rainforest-72-Chocolate-SUP-Simulations-v5.0-24OCT2025-SQ__74492.1761343051.jpg?c=2",
+          "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl"
+        },
+        {
+          "name": "Dark Chocolate Couverture 54% Cacao",
+          "img": "https://cdn11.bigcommerce.com/s-ham8sjk/images/stencil/500x500/products/77/1277/Santa_Barbara_54_Cacao_Back_Label__63499.1794635567.png?c=2",
+          "url": "https://www.santabarbarachocolate.com/?ref=sqdrauxl"
+        }
+      ]
     },
     {
       "store": "ENGWE",
@@ -58,7 +102,29 @@
       "domainSince": 2007,
       "trust": "established",
       "description": "Electric bikes for city and off-road riding.",
-      "description_es": "Bicicletas eléctricas urbanas y todoterreno."
+      "description_es": "Bicicletas eléctricas urbanas y todoterreno.",
+      "products": [
+        {
+          "name": "Engwe M20 1000W Full-sus Fat Tire Electric Bike | 28MPH",
+          "img": "https://us.engwe.com/cdn/shop/products/21.png?v=1724667976&width=800",
+          "url": "https://us.engwe.com/?ref=wkdvuvha"
+        },
+        {
+          "name": "Engwe EP-2 Pro 960W 20*4.0 Fat Tire Foldable Ebike - ENGWE",
+          "img": "https://us.engwe.com/cdn/shop/products/Ep-2pro_8ea8aca8-354c-4688-a324-7f88bd4fbff3.jpg?v=1714980301&width=800",
+          "url": "https://us.engwe.com/?ref=wkdvuvha"
+        },
+        {
+          "name": "Engwe E26 750W 26\" Fat Tire Electric Bike | 140KM Range",
+          "img": "https://us.engwe.com/cdn/shop/files/11_da3b4539-ffb6-4c6e-b8f3-8c4f1a91c958.jpg?v=1742454494&width=800",
+          "url": "https://us.engwe.com/?ref=wkdvuvha"
+        },
+        {
+          "name": "Engwe Engine Pro - 750W Fat Tire Folding Electric Bike",
+          "img": "https://us.engwe.com/cdn/shop/files/6_8245e44e-74ec-4927-9c2d-14c92a424f52.jpg?v=1715078347&width=800",
+          "url": "https://us.engwe.com/?ref=wkdvuvha"
+        }
+      ]
     },
     {
       "store": "Procolored EU",
@@ -71,7 +137,24 @@
       "domainSince": null,
       "trust": "unknown",
       "description": "UV and DTF printers for custom printing.",
-      "description_es": "Impresoras UV y DTF personalizadas."
+      "description_es": "Impresoras UV y DTF personalizadas.",
+      "products": [
+        {
+          "name": "Procolored K13 Lite DTF Printer 13\" A3",
+          "img": "https://www.procolored.eu/cdn/shop/files/K13_lite_white_10_ca4ab931-50b4-4d40-ba1e-b62e709de56a_375x200_crop_center.png?v=1773298889",
+          "url": "https://www.procolored.eu/?ref=lywattlt&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+        },
+        {
+          "name": "Procolored P13 DTF Printer 13\" A3 XP600",
+          "img": "https://www.procolored.eu/cdn/shop/files/P13_7467d12c-1a9b-4749-951f-2886a80996c1.png?v=1756111257&width=800",
+          "url": "https://www.procolored.eu/?ref=lywattlt&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+        },
+        {
+          "name": "Procolored F13 Panda DTF Printer 13\" A3 L1800",
+          "img": "https://www.procolored.eu/cdn/shop/files/F13_122abec3-bb32-4641-a2cc-3c51c3feb41e.png?v=1743063656&width=800",
+          "url": "https://www.procolored.eu/?ref=lywattlt&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+        }
+      ]
     },
     {
       "store": "Procolored",
@@ -84,7 +167,24 @@
       "domainSince": 2019,
       "trust": "established",
       "description": "UV and DTF printers for custom printing.",
-      "description_es": "Impresoras UV y DTF personalizadas."
+      "description_es": "Impresoras UV y DTF personalizadas.",
+      "products": [
+        {
+          "name": "Procolored F13 A3 DTF Printer | L1800 Roll-Fed",
+          "img": "https://www.procolored.com/cdn/shop/files/Procolored_F13_Panda_DTF_Printer_1.png?v=1770090526&width=800",
+          "url": "https://www.procolored.com/?ref=oanjiqev&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+        },
+        {
+          "name": "Procolored F13 Pro DTF Printer | 13\" A3 Dual XP600",
+          "img": "https://www.procolored.com/cdn/shop/files/F13_Pro_0479da75-8ab0-4338-bffa-583a1c04aa8c.png?v=1765786510&width=800",
+          "url": "https://www.procolored.com/?ref=oanjiqev&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+        },
+        {
+          "name": "Procolored K13 Lite DTF Printer",
+          "img": "https://www.procolored.com/cdn/shop/files/K13_lite_white_10.png?v=1775029352&width=800",
+          "url": "https://www.procolored.com/?ref=oanjiqev&utm_campaign=BIGSLOT&utm_medium=affiliate&utm_source=goaffpro"
+        }
+      ]
     },
     {
       "store": "ENGWE EU",
@@ -97,7 +197,29 @@
       "domainSince": 2021,
       "trust": "established",
       "description": "Electric bikes, EU store.",
-      "description_es": "Bicicletas eléctricas, tienda EU."
+      "description_es": "Bicicletas eléctricas, tienda EU.",
+      "products": [
+        {
+          "name": "ENGWE Engine Pro 3.0 Boost",
+          "img": "https://engwe-bikes-eu.com/cdn/shop/files/Engine_Pro_3.0_Boost_1.jpg?v=1754551012&width=800",
+          "url": "https://engwe-bikes-eu.com/?ref=vvrcquig"
+        },
+        {
+          "name": "ENGWE EP-2 3.0 Boost",
+          "img": "https://engwe-bikes-eu.com/cdn/shop/files/EP-23.0boost01.jpg?v=1767078940&width=800",
+          "url": "https://engwe-bikes-eu.com/?ref=vvrcquig"
+        },
+        {
+          "name": "Engine X",
+          "img": "https://engwe-bikes-eu.com/cdn/shop/files/Engine_X_7b4265c2-8fb7-45e9-9b17-538ace8ec3dd.png?v=1754270637&width=800",
+          "url": "https://engwe-bikes-eu.com/?ref=vvrcquig"
+        },
+        {
+          "name": "ENGWE M20",
+          "img": "https://engwe-bikes-eu.com/cdn/shop/files/M20_a24ec275-9877-4614-8caa-df60dbcc319a.jpg?v=1702018421&width=800",
+          "url": "https://engwe-bikes-eu.com/?ref=vvrcquig"
+        }
+      ]
     },
     {
       "store": "Giant Vapes",
@@ -110,7 +232,29 @@
       "domainSince": 2013,
       "trust": "established",
       "description": "Vaping devices and e-liquids.",
-      "description_es": "Dispositivos de vapeo y líquidos."
+      "description_es": "Dispositivos de vapeo y líquidos.",
+      "products": [
+        {
+          "name": "Foger Switch Pro 30K Disposable POD",
+          "img": "https://giantvapes.com/cdn/shop/files/Foger_Blue-Razz-Ice_Dispo_N_600x600_798263ed-34b8-4699-90a0-9b8a5b2ed0d5_533x.webp?v=1748651635",
+          "url": "https://giantvapes.com/?ref=qbckxrvl"
+        },
+        {
+          "name": "Geek Bar Pulse X 25K Disposable",
+          "img": "https://giantvapes.com/cdn/shop/files/PULSEBLACKBERRYBLUEBERRY-min_533x.webp?v=1763681284",
+          "url": "https://giantvapes.com/?ref=qbckxrvl"
+        },
+        {
+          "name": "Lost Mary MT35000 Turbo Disposable",
+          "img": "https://giantvapes.com/cdn/shop/files/Lost-Mary-MT35000-Turbo-Miami-Mint_533x.webp?v=1761611006",
+          "url": "https://giantvapes.com/?ref=qbckxrvl"
+        },
+        {
+          "name": "Geek Bar Pulse 15000 Disposable",
+          "img": "https://giantvapes.com/cdn/shop/files/Geebar_Pulse_Watermelon_Ice_533x.webp?v=1763680480",
+          "url": "https://giantvapes.com/?ref=qbckxrvl"
+        }
+      ]
     },
     {
       "store": "Apeborn Fitness",
@@ -123,7 +267,29 @@
       "domainSince": 2020,
       "trust": "established",
       "description": "Fitness and strength training gear.",
-      "description_es": "Equipo de fitness y fuerza."
+      "description_es": "Equipo de fitness y fuerza.",
+      "products": [
+        {
+          "name": "NextGen Ultra Muscle Stimulator",
+          "img": "https://apebornfitness.com/cdn/shop/files/image_1890.png?v=1781806046&width=820",
+          "url": "https://apebornfitness.com/?ref=zrmcsedl"
+        },
+        {
+          "name": "NextGen Ultra Full Body Kit",
+          "img": "https://apebornfitness.com/cdn/shop/files/1_1d30477e-29f5-412e-88a0-85182c4ce946.webp?v=1781805012&width=820",
+          "url": "https://apebornfitness.com/?ref=zrmcsedl"
+        },
+        {
+          "name": "NextGen Ultra Glute Stimulator",
+          "img": "https://apebornfitness.com/cdn/shop/files/image_1891.png?v=1781806119&width=820",
+          "url": "https://apebornfitness.com/?ref=zrmcsedl"
+        },
+        {
+          "name": "NextGen Ultra Thigh & Calf Stimulators",
+          "img": "https://apebornfitness.com/cdn/shop/files/image_1892.png?v=1781806141&width=820",
+          "url": "https://apebornfitness.com/?ref=zrmcsedl"
+        }
+      ]
     },
     {
       "store": "ENGWE UK",
@@ -136,7 +302,19 @@
       "domainSince": 2007,
       "trust": "established",
       "description": "Electric bikes, UK store.",
-      "description_es": "Bicicletas eléctricas, tienda UK."
+      "description_es": "Bicicletas eléctricas, tienda UK.",
+      "products": [
+        {
+          "name": "ENGWE L20 3.0 Pro",
+          "img": "https://uk.engwe.com/cdn/shop/files/L20-pro-second-imgs.webp?v=1787309640&width=1000",
+          "url": "https://uk.engwe.com/?ref=thtmcyti"
+        },
+        {
+          "name": "ENGWE E26",
+          "img": "https://uk.engwe.com/cdn/shop/files/e26-andy.jpg?v=1752133606&width=856",
+          "url": "https://uk.engwe.com/?ref=thtmcyti"
+        }
+      ]
     },
     {
       "store": "Ausom",
@@ -149,7 +327,29 @@
       "domainSince": 2023,
       "trust": "established",
       "description": "Electric scooters and e-bikes.",
-      "description_es": "Patinetes y bicicletas eléctricas."
+      "description_es": "Patinetes y bicicletas eléctricas.",
+      "products": [
+        {
+          "name": "Ausom L2 Max Dual Motor E-scooter",
+          "img": "https://ausomstore.com/cdn/shop/files/L2_max_dual_motor_9628b47e-f268-42be-9897-8ad5bbd86afe.jpg?v=1796378380&width=1000",
+          "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro"
+        },
+        {
+          "name": "Ausom Gosoul 2 Electric Scooter",
+          "img": "https://ausomstore.com/cdn/shop/files/gosoul_2_477f50e1-31ba-468f-8475-526a7d514b46.jpg?v=1796193524&width=800",
+          "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro"
+        },
+        {
+          "name": "Ausom DT2 Pro Electric Scooter",
+          "img": "https://ausomstore.com/cdn/shop/files/dt2-pro-main-Xmas.jpg?v=1796720128&width=800",
+          "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro"
+        },
+        {
+          "name": "Ausom K20 Pro (Laluz 2 Pro) Dual Motor E-Scooter",
+          "img": "https://ausomstore.com/cdn/shop/files/k20_pro_dual_motor_e86a103a-33e6-4354-b2dd-ebad83372a2c.jpg?v=1796192576&width=800",
+          "url": "https://ausomstore.com/?ref=evbzqvyf&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro"
+        }
+      ]
     },
     {
       "store": "Power Queen",
@@ -162,7 +362,24 @@
       "domainSince": 2021,
       "trust": "established",
       "description": "LiFePO4 batteries for solar and RV.",
-      "description_es": "Baterías LiFePO4 para solar y RV."
+      "description_es": "Baterías LiFePO4 para solar y RV.",
+      "products": [
+        {
+          "name": "Power Queen 12V 100Ah Group 24 Deep Cycle Lithium Battery",
+          "img": "https://ipowerqueen.com/cdn/shop/files/Power-Queen-12V-100Ah-Group-24-Deep-Cycle-Lithium-Battery-Power-Queen.jpg?crop=center&format=webp&v=1767671715&width=800",
+          "url": "https://ipowerqueen.com/?ref=bunbcfwa"
+        },
+        {
+          "name": "Power Queen 12V 100Ah Low-Temp Deep Cycle Lithium Battery",
+          "img": "https://ipowerqueen.com/cdn/shop/files/Power-Queen-12V-100Ah-Low-Temp-Deep-Cycle-Lithium-Battery-Power-Queen-40706056.jpg?crop=center&format=webp&v=1769159385&width=800",
+          "url": "https://ipowerqueen.com/?ref=bunbcfwa"
+        },
+        {
+          "name": "Power Queen 36V 50Ah Smart Deep Cycle Lithium Battery",
+          "img": "https://ipowerqueen.com/cdn/shop/files/PQ-38.4V50Ah-TM-BT-A100_9262863d-8cfc-4660-8fc3-34e2ffcea0a1.jpg?crop=center&format=webp&v=1767677936&width=800",
+          "url": "https://ipowerqueen.com/?ref=bunbcfwa"
+        }
+      ]
     },
     {
       "store": "Venalisa",
@@ -175,7 +392,29 @@
       "domainSince": 2016,
       "trust": "established",
       "description": "Gel nail polish and manicure products.",
-      "description_es": "Esmaltes en gel y manicura."
+      "description_es": "Esmaltes en gel y manicura.",
+      "products": [
+        {
+          "name": "V6 Gel Polish Set 22 Pcs With Color Card TPO Free Hema Free",
+          "img": "https://cdn.shopify.com/s/files/1/0486/1375/2994/files/V6-_1.jpg?v=1757986397",
+          "url": "https://venalisa.com/?ref=ejrdnjfb"
+        },
+        {
+          "name": "V1 Gel Polish Set 22 Pcs With Color Card TPO Free Hema Free",
+          "img": "https://cdn.shopify.com/s/files/1/0486/1375/2994/files/V1_1c14c300-7da4-4c32-ad00-e955ec82c4e3.jpg?v=1744885795",
+          "url": "https://venalisa.com/?ref=ejrdnjfb"
+        },
+        {
+          "name": "VIP5 Gel Polish Kit 60 Colors TPO Free Hema Free",
+          "img": "https://cdn.shopify.com/s/files/1/0486/1375/2994/files/71808k-1.jpg?v=1712654389",
+          "url": "https://venalisa.com/?ref=ejrdnjfb"
+        },
+        {
+          "name": "Venalisa VIP2 Kit 60 New Colors TPO Free Hema Free",
+          "img": "https://cdn.shopify.com/s/files/1/0486/1375/2994/files/VenalisaVIP2gelnailpolishkit60colors.jpg?v=1680244321",
+          "url": "https://venalisa.com/?ref=ejrdnjfb"
+        }
+      ]
     },
     {
       "store": "Calf Buster",
@@ -188,7 +427,29 @@
       "domainSince": 2022,
       "trust": "established",
       "description": "Calf training and fitness equipment.",
-      "description_es": "Equipo para pantorrillas y fitness."
+      "description_es": "Equipo para pantorrillas y fitness.",
+      "products": [
+        {
+          "name": "Calf Buster V2 - Calf Extension Machine for Calf Growth, Strength, Rehab, Ankle Strength",
+          "img": "https://thecalfbuster.com/cdn/shop/files/calf-buster-v2-calf-extension-machine-for-calf-growth-strength-rehab-ankle-strength-789863.jpg?v=1762540699&width=1000",
+          "url": "https://thecalfbuster.com/?ref=yceozpak"
+        },
+        {
+          "name": "Calf Buster V2 Elite Bundle",
+          "img": "https://thecalfbuster.com/cdn/shop/files/Frame_26768_2_1.png?v=1763049008&width=1000",
+          "url": "https://thecalfbuster.com/?ref=yceozpak"
+        },
+        {
+          "name": "Calf Stretcher — Effortless Deep Calf Stretching, Anytime",
+          "img": "https://thecalfbuster.com/cdn/shop/files/Frame_26765.png?v=1763049008&width=1000",
+          "url": "https://thecalfbuster.com/?ref=yceozpak"
+        },
+        {
+          "name": "Calf Stretching Strap — Extra Wide Support for Intense Training",
+          "img": "https://thecalfbuster.com/cdn/shop/files/Frame_26767_1.png?v=1763049005&width=1000",
+          "url": "https://thecalfbuster.com/?ref=yceozpak"
+        }
+      ]
     }
   ]
 }
