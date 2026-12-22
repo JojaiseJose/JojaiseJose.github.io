@@ -780,7 +780,7 @@ function renderCards(list){
       var d = document.createElement("span"); d.className = "discount"; d.textContent = c.discount;
       top.appendChild(d);
     }
-    card.appendChild(top); card.style.cursor='pointer'; card.onclick=function(e){if(e.target.tagName==='BUTTON'||e.target.tagName==='A')return; openStore(c)};
+    card.appendChild(top); 
     var desc=(lang==='es'&&c.description_es)?c.description_es:c.description; if(desc){var p=document.createElement('p');p.textContent=desc;card.appendChild(p);} if (c.title){ var p2 = document.createElement("p"); p2.textContent = c.title; card.appendChild(p2); }
     if (c.expires){
       var ex = document.createElement("div"); ex.className = "expires";
@@ -859,5 +859,5 @@ $("search-input").addEventListener("input", function(e){ query = e.target.value;
 
 render();
 </script>
-<nav><a href="privacy.html">Privacy</a> · <a href="about.html">About</a> · <a href="terms.html">Terms</a></nav><div class="store-modal" id="storeModal"><div class="store-box"><button id="closeModal">×</button><h2 id="modalStore"></h2><p id="modalDesc"></p><div class="prod-grid" id="prodGrid"></div></div></div></body>
+<nav><a href="privacy.html">Privacy</a> · <a href="about.html">About</a> · <a href="terms.html">Terms</a></nav></body>
 </html>
