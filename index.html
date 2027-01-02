@@ -199,8 +199,6 @@ footer a{color:var(--cobalt);font-weight:700}
     </div>
   </header>
 
-  <!-- AdSense: banner superior -->
-  <div class="ad-slot" aria-label=""><div class="ad-placeholder"></div></div>
 
   <section class="hero">
     <div>
@@ -235,8 +233,6 @@ footer a{color:var(--cobalt);font-weight:700}
       <p id="empty-body"></p>
     </div>
 
-    <!-- AdSense: entre cupones / bajo la lista -->
-    <div class="ad-slot" aria-label=""><div class="ad-placeholder"></div></div>
   </main>
 
   <section class="how">
@@ -248,8 +244,24 @@ footer a{color:var(--cobalt);font-weight:700}
     </div>
   </section>
 
-  <!-- AdSense: pie de página -->
-  <div class="ad-slot" aria-label=""><div class="ad-placeholder"></div></div>
+
+  <section class="how" aria-label="Buying guides">
+    <h2>Buying guides, not just codes</h2>
+    <p>A discount only helps if the purchase itself is right. Our original guides explain what to check before buying in each category we cover — legality, sizing, running costs, safety and the final delivered price — so the code is the last decision, not the first.</p>
+    <ul>
+      <li><a href="guides/how-to-use-promo-codes.html">How to use promo codes without surprises</a> — why codes get rejected, minimum spend and stacking rules.</li>
+      <li><a href="guides/how-we-check-codes.html">How CouponHunter checks codes and stores</a> — where codes come from and what we cannot verify.</li>
+      <li><a href="guides/ebike-buying-guide.html">E-bike and e-scooter buying guide</a> — legality, battery watt-hours and real range.</li>
+      <li><a href="guides/lifepo4-battery-guide.html">LiFePO4 battery buying guide</a> — sizing in watt-hours, BMS current and charger profiles.</li>
+      <li><a href="guides/uv-dtf-printer-guide.html">UV and DTF printer buying guide</a> — which technology suits your product and what it costs to run.</li>
+      <li><a href="guides/gel-nail-polish-guide.html">Gel nail polish guide</a> — lamp matching, skin safety and removal.</li>
+      <li><a href="guides/home-fitness-gear-guide.html">Home fitness gear guide</a> — space, load ratings and progression.</li>
+      <li><a href="guides/chocolate-buying-guide.html">Chocolate and cacao buying guide</a> — cacao percentage, ingredients and heat in transit.</li>
+      <li><a href="guides/safe-online-shopping-checklist.html">Safe online shopping checklist</a> — seller checks, restricted products and payment safety.</li>
+    </ul>
+    <p><a href="guides/">All buying guides</a> · <a href="about.html">About CouponHunter</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    <nav aria-label="Store promo codes"><a href="stores/wattcycle.html">Wattcycle promo code</a> · <a href="stores/genpeptide.html">GenPeptide promo code</a> · <a href="stores/santa-barbara-chocolate.html">Santa Barbara Chocolate promo code</a> · <a href="stores/engwe.html">ENGWE promo code</a> · <a href="stores/procolored-eu.html">Procolored EU promo code</a> · <a href="stores/procolored.html">Procolored promo code</a> · <a href="stores/engwe-eu.html">ENGWE EU promo code</a> · <a href="stores/giant-vapes.html">Giant Vapes promo code</a> · <a href="stores/apeborn-fitness.html">Apeborn Fitness promo code</a> · <a href="stores/engwe-uk.html">ENGWE UK promo code</a> · <a href="stores/ausom.html">Ausom promo code</a> · <a href="stores/power-queen.html">Power Queen promo code</a> · <a href="stores/venalisa.html">Venalisa promo code</a> · <a href="stores/calf-buster.html">Calf Buster promo code</a></nav>
+  </section>
 
   <footer>
     <span class="fbrand">CouponHunter</span>
@@ -805,12 +817,6 @@ function renderCards(list){
     }
     card.appendChild(actions);
     grid.appendChild(card);
-    if (i === 2 && list.length > 3){
-      var ad = document.createElement("div");
-      ad.className = "ad-slot feed"; ad.setAttribute("aria-label","");
-      ad.innerHTML = '<div class="ad-placeholder"></div>';
-      grid.appendChild(ad);
-    }
   });
 }
 
@@ -859,5 +865,5 @@ $("search-input").addEventListener("input", function(e){ query = e.target.value;
 
 render();
 </script>
-<nav><a href="privacy.html">Privacy</a> · <a href="about.html">About</a> · <a href="terms.html">Terms</a></nav><nav aria-label="Store promo codes"><a href="stores/wattcycle.html">Wattcycle promo code</a> · <a href="stores/genpeptide.html">GenPeptide promo code</a> · <a href="stores/santa-barbara-chocolate.html">Santa Barbara Chocolate promo code</a> · <a href="stores/engwe.html">ENGWE promo code</a> · <a href="stores/procolored-eu.html">Procolored EU promo code</a> · <a href="stores/procolored.html">Procolored promo code</a> · <a href="stores/engwe-eu.html">ENGWE EU promo code</a> · <a href="stores/giant-vapes.html">Giant Vapes promo code</a> · <a href="stores/apeborn-fitness.html">Apeborn Fitness promo code</a> · <a href="stores/engwe-uk.html">ENGWE UK promo code</a> · <a href="stores/ausom.html">Ausom promo code</a> · <a href="stores/power-queen.html">Power Queen promo code</a> · <a href="stores/venalisa.html">Venalisa promo code</a> · <a href="stores/calf-buster.html">Calf Buster promo code</a></nav></body>
+</body>
 </html>
